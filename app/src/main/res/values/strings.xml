@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Waterly</string>
+
+    <string name="login_title">Waterly 🌱</string>
+    <string name="login_subtitle">Выращивай растения, выпивая воду</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="remember_me">Запомнить меня</string>
+    <string name="error_empty_fields">Заполните все поля</string>
+    <string name="error_login_failed">Неверный логин или пароль</string>
+    <string name="error_register_failed">Ошибка регистрации</string>
+    <string name="error_login_exists">Логин уже занят</string>
+    <string name="success_register">Регистрация успешна!</string>
+    <string name="error_network">Ошибка сети. Проверьте подключение</string>
+
+    <string name="water_progress_format">%1$.1f л / %2$.1f л</string>
+    <string name="coin_format">%d 🪙</string>
+    <string name="btn_water_200">+200 мл</string>
+    <string name="btn_water_500">+500 мл</string>
+    <string name="btn_water_custom">+ Своё</string>
+    <string name="plant_stage_sprout">Росток</string>
+    <string name="plant_stage_small">Маленькое</string>
+    <string name="plant_stage_medium">Среднее</string>
+    <string name="plant_stage_large">Цветущее</string>
+    <string name="plant_stage_wilted">Увядшее</string>
+    <string name="coins_earned">+%d монет за выполнение нормы!</string>
+    <string name="custom_volume_title">Введите объём воды</string>
+    <string name="custom_volume_hint">Объём (мл)</string>
+    <string name="btn_ok">ОК</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="no_active_plant">Нет активного растения.\nПосетите магазин!</string>
+
+    <string name="shop_title">Магазин растений</string>
+    <string name="balance_format">Баланс: %d 🪙</string>
+    <string name="btn_buy">Купить</string>
+    <string name="btn_select">Выбрать</string>
+    <string name="btn_equipped">Активно</string>
+    <string name="price_format">%d 🪙</string>
+    <string name="not_enough_coins">Недостаточно монет!</string>
+    <string name="purchase_success">Растение куплено!</string>
+    <string name="select_success">Растение активировано!</string>
+
+    <string name="log_title">Журнал поливов</string>
+    <string name="log_total_today">Всего за сегодня: %d мл</string>
+    <string name="log_volume_format">%d мл</string>
+    <string name="log_empty">Записей пока нет.\nВыпейте воды!</string>
+
+    <string name="notification_channel_name">Напоминания о воде</string>
+    <string name="notification_channel_desc">Напоминания о необходимости выпить воды</string>
+    <string name="notification_title">Ваше растение хочет пить!</string>
+    <string name="notification_text">Осталось выпить %1$.1f л до конца дня. Не забудьте полить!</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_shop">Магазин</string>
+    <string name="nav_log">Журнал</string>
+    <string name="nav_logout">Выйти</string>
+</resources>

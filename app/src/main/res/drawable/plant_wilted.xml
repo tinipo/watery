@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Горшок -->
+    <path
+        android:fillColor="#D2691E"
+        android:pathData="M60,155 L65,195 L135,195 L140,155 Z" />
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M55,150 L145,150 L145,160 L55,160 Z" />
+    <!-- Земля (сухая) -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M65,155 L135,155 L133,170 L67,170 Z" />
+    <!-- Стебель (наклонённый, вялый) -->
+    <path
+        android:pathData="M100,155 Q95,120 85,90"
+        android:strokeWidth="5"
+        android:strokeColor="#8D6E63" />
+    <!-- Увядшие листья (поникшие) -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M90,130 Q65,135 70,150 Q80,138 90,130" />
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M95,115 Q110,125 115,140 Q105,128 95,115" />
+    <path
+        android:fillColor="#BCAAA4"
+        android:pathData="M88,105 Q68,112 72,125 Q78,112 88,105" />
+    <path
+        android:fillColor="#BCAAA4"
+        android:pathData="M87,95 Q100,105 105,118 Q96,105 87,95" />
+    <!-- Верхушка (поникшая) -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M85,90 Q78,85 75,92 Q80,88 85,90" />
+    <!-- Грустные капельки -->
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M70,80 Q68,75 70,72 Q72,75 70,80"
+        android:alpha="0.5" />
+</vector>

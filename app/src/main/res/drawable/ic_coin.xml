@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Монетка -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M12,2 A10,10 0 1,0 12,22 A10,10 0 1,0 12,2 Z" />
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M12,4 A8,8 0 1,0 12,20 A8,8 0 1,0 12,4 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M12,6 A6,6 0 1,0 12,18 A6,6 0 1,0 12,6 Z" />
+    <!-- Буква W -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M8,9 L9.5,15 L12,10 L14.5,15 L16,9"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FF8F00" />
+</vector>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Горшок -->
+    <path
+        android:fillColor="#D2691E"
+        android:pathData="M60,155 L65,195 L135,195 L140,155 Z" />
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M55,150 L145,150 L145,160 L55,160 Z" />
+    <!-- Земля -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M65,155 L135,155 L133,170 L67,170 Z" />
+    <!-- Стебель -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M100,155 L100,60"
+        android:strokeWidth="6"
+        android:strokeColor="#2E7D32" />
+    <!-- Ветки -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M100,130 L75,115"
+        android:strokeWidth="3"
+        android:strokeColor="#2E7D32" />
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M100,110 L130,95"
+        android:strokeWidth="3"
+        android:strokeColor="#2E7D32" />
+    <!-- Листья нижние -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M75,115 Q55,105 60,85 Q70,100 75,115" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M75,115 Q65,130 55,120 Q65,115 75,115" />
+    <!-- Листья верхние -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M130,95 Q145,80 140,65 Q132,80 130,95" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M130,95 Q140,105 148,95 Q138,92 130,95" />
+    <!-- Листья на стебле -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M100,90 Q82,75 88,60 Q95,75 100,90" />
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M100,80 Q118,65 112,50 Q105,65 100,80" />
+    <!-- Верхушка -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M100,60 Q88,45 100,30 Q112,45 100,60" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M100,50 Q94,42 100,35 Q106,42 100,50" />
+</vector>

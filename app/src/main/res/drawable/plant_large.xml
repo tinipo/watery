@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Горшок -->
+    <path
+        android:fillColor="#D2691E"
+        android:pathData="M60,160 L65,198 L135,198 L140,160 Z" />
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M55,155 L145,155 L145,165 L55,165 Z" />
+    <!-- Земля -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M65,160 L135,160 L133,172 L67,172 Z" />
+    <!-- Стебель -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M100,160 L100,45"
+        android:strokeWidth="7"
+        android:strokeColor="#1B5E20" />
+    <!-- Ветки -->
+    <path
+        android:pathData="M100,140 L65,125"
+        android:strokeWidth="4"
+        android:strokeColor="#2E7D32" />
+    <path
+        android:pathData="M100,120 L140,105"
+        android:strokeWidth="4"
+        android:strokeColor="#2E7D32" />
+    <path
+        android:pathData="M100,95 L60,80"
+        android:strokeWidth="3"
+        android:strokeColor="#2E7D32" />
+    <path
+        android:pathData="M100,75 L135,60"
+        android:strokeWidth="3"
+        android:strokeColor="#2E7D32" />
+    <!-- Листья нижние -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M65,125 Q42,110 50,90 Q58,108 65,125" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M65,125 Q50,135 42,122 Q52,120 65,125" />
+    <!-- Листья правые -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M140,105 Q158,88 152,70 Q145,88 140,105" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M140,105 Q155,112 160,102 Q148,100 140,105" />
+    <!-- Листья верхние -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,80 Q40,65 48,48 Q55,65 60,80" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M135,60 Q150,45 145,30 Q138,45 135,60" />
+    <!-- Цветы -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M100,45 Q90,35 100,22 Q110,35 100,45" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M100,38 Q88,38 88,28 Q100,30 100,38" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M100,38 Q112,38 112,28 Q100,30 100,38" />
+    <!-- Центр цветка -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M100,38 m-5,0 a5,5 0,1 1,10 0 a5,5 0,1 1,-10 0" />
+    <!-- Маленькие цветочки на ветках -->
+    <path
+        android:fillColor="#CE93D8"
+        android:pathData="M50,90 m-6,0 a6,6 0,1 1,12 0 a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M50,90 m-2.5,0 a2.5,2.5 0,1 1,5 0 a2.5,2.5 0,1 1,-5 0" />
+    <path
+        android:fillColor="#CE93D8"
+        android:pathData="M152,70 m-6,0 a6,6 0,1 1,12 0 a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M152,70 m-2.5,0 a2.5,2.5 0,1 1,5 0 a2.5,2.5 0,1 1,-5 0" />
+</vector>

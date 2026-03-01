@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Горшок -->
+    <path
+        android:fillColor="#D2691E"
+        android:pathData="M60,140 L65,180 L135,180 L140,140 Z" />
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M55,135 L145,135 L145,145 L55,145 Z" />
+    <!-- Земля -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M65,140 L135,140 L133,155 L67,155 Z" />
+    <!-- Росток -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M100,140 L100,110"
+        android:strokeWidth="4"
+        android:strokeColor="#4CAF50" />
+    <!-- Листочек слева -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M100,120 Q85,110 90,100 Q95,110 100,120" />
+    <!-- Листочек справа -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M100,115 Q115,105 110,95 Q105,105 100,115" />
+</vector>
